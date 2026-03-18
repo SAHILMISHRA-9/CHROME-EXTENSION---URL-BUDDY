@@ -12,12 +12,12 @@ input{
     border: 1px solid green;
 }
 button{  
-    background-color: rgb(100, 166, 1);
+    background-color: rgb(44, 206, 238);
     color: aliceblue;
     /* font-size: 20px; */
     /* padding: 20px; */
     padding: 10px 20px ;
-    border: 1px solid #5f9341;
+    border: 1px solid #000000;
     font-weight: bold;
 }
 #delete-btn{
@@ -36,5 +36,5 @@ li{
     margin-top: 5px;
 }
 a{
- color: green;
+ color: rgb(86, 68, 203);
 }
