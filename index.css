@@ -9,21 +9,21 @@ input{
     box-sizing: border-box;
     margin-bottom: 4px;
     padding: 10px;
-    border: 1px solid green;
+    border: 1px solid rgb(0, 0, 0);
 }
 button{  
-    background-color: rgb(100, 166, 1);
+    background-color: rgb(247, 27, 27);
     color: aliceblue;
     /* font-size: 20px; */
     /* padding: 20px; */
     padding: 10px 20px ;
-    border: 1px solid #5f9341;
+    border: 1px solid #000000;
     font-weight: bold;
 }
 #delete-btn{
     background-color: white;
     
-    color: rgb(56, 90, 5);
+    color: rgb(170, 5, 5);
 
 }
 
@@ -36,5 +36,5 @@ li{
     margin-top: 5px;
 }
 a{
- color: green;
+ color: rgb(114, 0, 0);
 }
