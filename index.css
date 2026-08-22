@@ -12,7 +12,7 @@ input{
     border: 1px solid rgb(0, 0, 0);
 }
 button{  
-    background-color: rgb(100, 166, 1);
+    background-color: rgb(180, 0, 0);
     color: aliceblue;
     /* font-size: 20px; */
     /* padding: 20px; */
@@ -36,5 +36,5 @@ li{
     margin-top: 5px;
 }
 a{
- color: green;
+ color: rgb(151, 0, 0);
 }
