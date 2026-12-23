@@ -4,6 +4,7 @@ const inputBtn = document.getElementById("input-btn")
 const deleteBtn=document.getElementById("delete-btn")
 const tabBtn=document.getElementById("tab-btn")
 const ulEl=document.getElementById("ul-el")
+const singleDeleteButton=document.getElementById("single-delete-btn")
 
 const leadsFromLocalStorage=JSON.parse(localStorage.getItem("myLeads"))
 
@@ -47,12 +48,19 @@ function render(leads){
 
 deleteBtn.addEventListener("dblclick",function(){
     // localStorage.removeItem("myLeads")
-    localStorage.clear()
-    // localStorage.removeItem("myLeads")
+    // localStorage.clear()
+    localStorage.removeItem("myLeads")
     myLeads=[]
     render(myLeads)
 })
 
+singleDeleteButton.addEventListener("click",function(){
+    // localStorage.removeItem("myLeads")
+    myLeads.pop()
+    localStorage.setItem("myLeads",JSON.stringify(myLeads))
+    render(myLeads)
+})
+    
 
 
 inputBtn.addEventListener("click",function(){
