@@ -48,9 +48,12 @@ function render(leads){
 deleteBtn.addEventListener("dblclick",function(){
     // localStorage.removeItem("myLeads")
     localStorage.clear()
+    // localStorage.removeItem("myLeads")
     myLeads=[]
     render(myLeads)
 })
+
+
 
 inputBtn.addEventListener("click",function(){
     if(inputEl.value.trim()=="") return
